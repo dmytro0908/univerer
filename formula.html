@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulas</title>
+    <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+    <!-- Навігація -->
+    <nav class="navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="setting.html">Settings</a></li>
+            <li><a href="formula.html" aria-current="page">Formulas</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <header class="header">
+            <h1>Formula Settings</h1>
+            <div class="header-controls">
+                <button class="btn btn-secondary">Discard</button>
+                <button class="btn btn-primary disabled">Save</button>
+            </div>
+        </header>
+
+        <div class="formula-title-field input-field">
+            <label class="input-label">Title</label>
+            <input type="text" class="input" placeholder="formula-name">
+        </div>
+
+        <div class="formula-main">
+            <!-- Formula Settings Column -->
+            <div class="formula-settings formula-column">
+                <!-- Formula Settings Card -->
+                <div class="formula-settings-card">
+                    <div class="formula-heading">
+                        <h2>Formula settings</h2>
+                        <span class="formula-heading-icon">?</span>
+                    </div>
+                    
+                    <div class="input-field">
+                        <label class="input-label">Formula</label>
+                        <input type="text" class="input" placeholder="X * Y">
+                        <p class="input-description">X - cryptocurrency price, Y - product price</p>
+                    </div>
+
+                    <div class="input-field">
+                        <label class="input-label">Frequency</label>
+                        <input type="text" class="input" placeholder="1000">
+                        <p class="input-description">Cryptocurrency prices update frequency in milliseconds</p>
+                    </div>
+                </div>
+
+                <!-- Search Crypto Card -->
+                <div class="search-card">
+                    <div class="input-field input-field-search">
+                        <input type="text" class="input search-input" placeholder="Search">
+                        <p class="input-description">Select crypto from the list or search the one you need</p>
+                    </div>
+
+                    <div class="search-results">
+                        <div class="search-result">
+                            <span class="search-result-name">Bitcoin</span>
+                        </div>
+                        <div class="search-result">
+                            <span class="search-result-name">Ethereum</span>
+                        </div>
+                        <div class="search-result">
+                            <span class="search-result-name">Ripple</span>
+                        </div>
+                        <div class="search-result">
+                            <span class="search-result-name">Litecoin</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary">Save</button>
+                </div>
+            </div>
+
+            <!-- Collections & Products Column -->
+            <div class="formula-collections formula-column">
+                <!-- Add Collections Card -->
+                <div class="collections-card">
+                    <h2>Add collections</h2>
+                    
+                    <div class="input-field input-field-search">
+                        <input type="text" class="input search-input" placeholder="Search">
+                    </div>
+
+                    <div class="selected-count">
+                        <span>2 selected</span>
+                    </div>
+
+                    <div class="custom-checkbox-list">
+                        <label class="custom-checkbox">
+                            <input type="checkbox">
+                            <span class="checkbox-checkmark"></span>
+                            Collection 1
+                        </label>
+                        <label class="custom-checkbox">
+                            <input type="checkbox">
+                            <span class="checkbox-checkmark"></span>
+                            Collection 2
+                        </label>
+                        <label class="custom-checkbox">
+                            <input type="checkbox">
+                            <span class="checkbox-checkmark"></span>
+                            Collection 3
+                        </label>
+                    </div>
+
+                    <div class="card-actions">
+                        <button class="btn btn-secondary">Cancel</button>
+                        <button class="btn btn-primary">Save</button>
+                    </div>
+                </div>
+
+                <!-- Add Products Card -->
+                <div class="products-card">
+                    <h2>Add products</h2>
+                    
+                    <div class="input-field input-field-search">
+                        <input type="text" class="input search-input" placeholder="Search">
+                    </div>
+
+                    <div class="custom-checkbox-list">
+                        <div class="product-group">
+                            <label class="custom-checkbox">
+                                <input type="checkbox">
+                                <span class="checkbox-checkmark"></span>
+                                Product 1
+                            </label>
+                            <div class="variants">
+                                <label class="custom-checkbox">
+                                    <input type="checkbox">
+                                    <span class="checkbox-checkmark"></span>
+                                    Variant 1
+                                </label>
+                                <label class="custom-checkbox">
+                                    <input type="checkbox">
+                                    <span class="checkbox-checkmark"></span>
+                                    Variant 2
+                                </label>
+                                <label class="custom-checkbox">
+                                    <input type="checkbox">
+                                    <span class="checkbox-checkmark"></span>
+                                    Variant 3
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="product-group">
+                            <label class="custom-checkbox">
+                                <input type="checkbox">
+                                <span class="checkbox-checkmark"></span>
+                                Product 2
+                            </label>
+                            <div class="variants">
+                                <label class="custom-checkbox">
+                                    <input type="checkbox">
+                                    <span class="checkbox-checkmark"></span>
+                                    Variant 1
+                                </label>
+                                <label class="custom-checkbox">
+                                    <input type="checkbox">
+                                    <span class="checkbox-checkmark"></span>
+                                    Variant 2
+                                </label>
+                                <label class="custom-checkbox">
+                                    <input type="checkbox">
+                                    <span class="checkbox-checkmark"></span>
+                                    Variant 3
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card-actions">
+                        <button class="btn btn-secondary">Cancel</button>
+                        <button class="btn btn-primary">Save</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
