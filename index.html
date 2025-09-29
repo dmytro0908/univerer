@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CoinSync</title>
+
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="resources/reset.css">
+  <link rel="stylesheet" href="resources/styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="page-heading">Settings</h1>
+
+    <div class="tabs">
+      <button class="tab active">All settings</button>
+      <button class="tab">Published</button>
+      <button class="tab">BTC</button>
+      <button class="tab">USDT</button>
+      <button class="tab">TON</button>
+    </div>
+
+    <table class="settings-table">
+      <thead>
+        <tr>
+          <th>Setting name</th>
+          <th>Status</th>
+          <th>Delete</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="#">BTC increase each 2 sec for T-Shirts</a></td>
+          <td class="status draft">Draft</td>
+          <td><button class="btn-delete"><img src="Icon-remove.svg" alt="delete" width="20"></button></td>
+        </tr>
+        <tr>
+          <td><a href="#">USDT decrease each 1 sec for Hoodies</a></td>
+          <td class="status active">Active</td>
+          <td><button class="btn-delete"><img src="Icon-remove.svg" alt="delete" width="20"></button></td>
+        </tr>
+        <tr>
+          <td><a href="#">TON based for merch each 1 min</a></td>
+          <td class="status active">Active</td>
+          <td><button class="btn-delete"><img src="Icon-remove.svg" alt="delete" width="20"></button></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>
